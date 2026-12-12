@@ -118,6 +118,16 @@
   </tr>
 </table>
 
+### 📦 Verified Production Releases (`v1.0.0`)
+
+| Repository | Release | Primary Stack | Automated Verification |
+|---|---|---|---|
+| [**agentic-devsecops-copilot**](https://github.com/shrutibawase/agentic-devsecops-copilot) | `v1.0.0` | Python 3.13, MCP JSON-RPC, Hybrid RAG, Swarm, Helm | `56/56` Unit & E2E Tests + Flake8/Bandit |
+| [**cloud-finops-sentinel**](https://github.com/shrutibawase/cloud-finops-sentinel) | `v1.0.0` | Azure & AWS FinOps, P95/Z-Score Analytics, Infracost, Helm | `24/24` Unit & E2E Tests + CI Gate |
+| [**azure-enterprise-landing-zones**](https://github.com/shrutibawase/azure-enterprise-landing-zones) | `v1.0.0` | Terraform, Terragrunt, Azure CAF, DCR/KQL, GRS DR | `35+` Automated E2E Checks + Drift Sync |
+| [**zero-trust-k8s-gitops**](https://github.com/shrutibawase/zero-trust-k8s-gitops) | `v1.0.0` | AKS, ArgoCD, Sigstore Cosign, Kyverno, Cilium eBPF | SLSA L3 Supply Chain & Policy Audits |
+| [**azure-vm-app-deployment**](https://github.com/shrutibawase/azure-vm-app-deployment) | `v1.0.0` | Terraform, Ansible, Azure Key Vault, GitHub Actions | Hardened VM & CI Validation Pipeline |
+
 ---
 
 ## 🏛️ Enterprise Cloud Architecture & AI Reasoning Blueprint
