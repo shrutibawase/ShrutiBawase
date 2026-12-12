@@ -52,7 +52,7 @@
 <table width="100%" border="0">
   <tr>
     <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/shrutibawase/azure-enterprise-landing-zones">azure-enterprise-landing-zones</a></h3>
+      <h3>🏛️ <a href="https://github.com/shrutibawase/azure-enterprise-landing-zones">azure-enterprise-landing-zones</a> <code>v1.0.0</code></h3>
       <p><b>Enterprise Cloud Landing Zones (CAF) in Terraform</b></p>
       <ul>
         <li><b>Dynamic Blocks:</b> Nested <code>security_rule</code>, UDR <code>route</code>, and VMSS extensions.</li>
@@ -66,23 +66,23 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/shrutibawase/agentic-devsecops-copilot">agentic-devsecops-copilot</a></h3>
+      <h3>🤖 <a href="https://github.com/shrutibawase/agentic-devsecops-copilot">agentic-devsecops-copilot</a> <code>v1.0.0</code></h3>
       <p><b>Autonomous AI DevSecOps &amp; SRE Copilot Platform</b></p>
       <ul>
-        <li><b>Model Context Protocol:</b> Custom JSON-RPC 2.0 MCP server for zero-leakage cluster queries.</li>
-        <li><b>SRE RAG Engine:</b> Semantic search indexing post-mortems and KQL runbooks.</li>
-        <li><b>Self-Healing Agent:</b> Auto-diagnoses OOMKilled/drifts and drafts 1-click merge pull requests.</li>
+        <li><b>MCP &amp; Hybrid RAG:</b> JSON-RPC 2.0 MCP server + Okapi BM25 / Cosine RRF retrieval.</li>
+        <li><b>Multi-Agent Swarm:</b> Raft-style leader election, CAS blackboard, &amp; SecurityAuditor veto quorum.</li>
+        <li><b>Self-Healing &amp; SLSA L3:</b> AST-preserving PRs with in-toto provenance, Prometheus, &amp; Helm (<code>56/56</code> tests).</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/MCP-2024-8B5CF6?style=flat-square&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vector_RAG-6366F1?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/SLSA-Level_3-critical?style=flat-square" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔒 <a href="https://github.com/shrutibawase/zero-trust-k8s-gitops">zero-trust-k8s-gitops</a></h3>
+      <h3>🔒 <a href="https://github.com/shrutibawase/zero-trust-k8s-gitops">zero-trust-k8s-gitops</a> <code>v1.0.0</code></h3>
       <p><b>Kubernetes GitOps &amp; SLSA Level 3 Supply Chain Security</b></p>
       <ul>
         <li><b>Cryptographic Signing:</b> Keyless OIDC container signing with <b>Sigstore Cosign</b>.</li>
@@ -96,18 +96,24 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/shrutibawase/cloud-finops-sentinel">cloud-finops-sentinel</a></h3>
-      <p><b>Automated Cloud Waste Elimination &amp; Rightsizing Sentinel</b></p>
+      <h3>💰 <a href="https://github.com/shrutibawase/cloud-finops-sentinel">cloud-finops-sentinel</a> <code>v1.0.0</code></h3>
+      <p><b>Multi-Cloud FinOps Discovery, Rightsizing &amp; PR Governance Engine</b></p>
       <ul>
-        <li><b>Waste Reaper:</b> Detects orphaned managed disks, unassociated IPs, and idle gateways.</li>
-        <li><b>Compute Rightsizing:</b> Analyzes 30-day P95/P99 CPU/RAM to downsize over-provisioned SKUs.</li>
-        <li><b>Auto-Scheduler:</b> Shuts down non-prod instances off-hours, cutting compute by <b>65%</b>.</li>
+        <li><b>Multi-Cloud Discovery:</b> Azure/AWS waste reaper + Kubernetes P95 CPU/RAM slack reclamation.</li>
+        <li><b>Anomaly &amp; Forecasting:</b> Z-Score/EWMA spend spike detector &amp; 12-month OPEX forecaster.</li>
+        <li><b>Shift-Left Gate &amp; Metrics:</b> Infracost budget gates, chargeback ledger, &amp; Helm CronJob (<code>24/24</code> tests).</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/FinOps-Automated-22c55e?style=flat-square" />
+        <img src="https://img.shields.io/badge/FinOps-v1.0.0-22c55e?style=flat-square" />
         <img src="https://img.shields.io/badge/Azure_%26_AWS-0078D4?style=flat-square" />
         <img src="https://img.shields.io/badge/Infracost-PR_Gate-blue?style=flat-square" />
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🖥️ <a href="https://github.com/shrutibawase/azure-vm-app-deployment">azure-vm-app-deployment</a> <code>v1.0.0</code></h3>
+      <p><b>Modular Production Azure VM Application Stack (Terraform + Ansible)</b> — Automated hardened VM provisioning, NSG microsegmentation, Key Vault secret injection, and GitHub Actions deployment pipelines. See <a href="https://github.com/shrutibawase/ShrutiBawase/blob/main/PORTFOLIO.md"><b>Full Architectural Index</b></a>.</p>
     </td>
   </tr>
 </table>
