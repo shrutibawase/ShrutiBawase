@@ -141,7 +141,8 @@
 > **Architectural Highlights:**
 > - **Transit Core:** ExpressRoute Active-Active connectivity terminating at a centralized **Hub VNet**.
 > - **Zero-Trust Egress:** User Defined Routes (UDRs `0.0.0.0/0`) forcing all egress through **Azure Firewall Premium** with TLS inspection.
-> - **Autonomous Reasoning Layer:** Custom **Model Context Protocol (MCP)** server providing safe cluster inspection to LLMs, retrieving verified runbooks via vector search, and dispatching self-healing PRs.
+> - **Autonomous Reasoning & Swarm Consensus:** Custom **MCP** server + **Hybrid RAG** + multi-agent Raft-inspired swarm consensus dispatching SLSA Level 3 attested GitOps PRs.
+> - **FinOps & Observability Control Plane:** Prometheus OpenMetrics exporters, W3C TraceContext spans, Alertmanager webhooks, & Infracost PR budget gates.
 
 ---
 
@@ -162,6 +163,9 @@
     <img src="https://img.shields.io/badge/Trivy-0052D4?style=flat-square&logo=trivy&logoColor=white" />
     <img src="https://img.shields.io/badge/Checkov-FF6F00?style=flat-square&logo=bridgecrew&logoColor=white" />
     <img src="https://img.shields.io/badge/Infracost-3B82F6?style=flat-square" />
+    <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" />
+    <img src="https://img.shields.io/badge/SLSA_Level_3-DC2626?style=flat-square" />
+    <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" />
   </p>
 </div>
 
