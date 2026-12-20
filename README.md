@@ -111,6 +111,36 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/shrutibawase/chaos-resilience-platform">chaos-resilience-platform</a> <code>v1.0.0</code></h3>
+      <p><b>Deterministic Kubernetes Chaos Engineering &amp; GameDay Engine</b></p>
+      <ul>
+        <li><b>SLO Hypothesis &amp; Guards:</b> Validates steady-state SLOs while blocking control-plane namespaces &amp; capping blast radius at <code>&lt;=25%</code>.</li>
+        <li><b>7 Fault Drivers &amp; CRDs:</b> <code>pod_kill</code>, latency, packet loss, CPU/mem, DNS &amp; AZ drain with unconditional rollback and Chaos Mesh YAML.</li>
+        <li><b>GameDay &amp; Burn Gates:</b> Multi-window error-budget freeze gates, resilience grading (<code>A+</code>–<code>F</code>), Prometheus &amp; Helm (<code>16/16</code> tests).</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Chaos_Mesh-SLO_Verified-ef4444?style=flat-square" />
+        <img src="https://img.shields.io/badge/Kubernetes-Fault_Injection-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+        <img src="https://img.shields.io/badge/GameDay-Scored-10b981?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 <a href="https://github.com/shrutibawase/zero-trust-secrets-mesh">zero-trust-secrets-mesh</a> <code>v1.0.0</code></h3>
+      <p><b>SPIFFE Workload Identity, JIT Secrets &amp; mTLS Control Plane</b></p>
+      <ul>
+        <li><b>SPIFFE &amp; Dynamic Secrets:</b> HMAC-SHA256 JWT-SVID attestation + renewable PostgreSQL/Azure STS JIT credential leasing.</li>
+        <li><b>Envelope KMS &amp; mTLS CA:</b> 256-bit DEK/KEK rotation, short-lived X.509 certs with CRL, &amp; AWS/Azure OIDC federation.</li>
+        <li><b>Audit, ESO &amp; Packaging:</b> Entropy leak scanner, SHA-256 audit ledger, ESO CRDs, Prometheus &amp; Helm (<code>12/12</code> tests).</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/SPIFFE-JWT--SVID-10b981?style=flat-square" />
+        <img src="https://img.shields.io/badge/mTLS-X.509_CA-8B5CF6?style=flat-square" />
+        <img src="https://img.shields.io/badge/ESO-v1beta1-326CE5?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <h3>🖥️ <a href="https://github.com/shrutibawase/azure-vm-app-deployment">azure-vm-app-deployment</a> <code>v1.0.0</code></h3>
       <p><b>Modular Production Azure VM Application Stack (Terraform + Ansible)</b> — Automated hardened VM provisioning, NSG microsegmentation, Key Vault secret injection, and GitHub Actions deployment pipelines. See <a href="https://github.com/shrutibawase/ShrutiBawase/blob/main/PORTFOLIO.md"><b>Full Architectural Index</b></a>.</p>
@@ -124,6 +154,8 @@
 |---|---|---|---|
 | [**agentic-devsecops-copilot**](https://github.com/shrutibawase/agentic-devsecops-copilot) | `v1.0.0` | Python 3.13, MCP JSON-RPC, Hybrid RAG, Swarm, Helm | `56/56` Unit & E2E Tests + Flake8/Bandit |
 | [**cloud-finops-sentinel**](https://github.com/shrutibawase/cloud-finops-sentinel) | `v1.0.0` | Azure & AWS FinOps, P95/Z-Score Analytics, Infracost, Helm | `24/24` Unit & E2E Tests + CI Gate |
+| [**chaos-resilience-platform**](https://github.com/shrutibawase/chaos-resilience-platform) | `v1.0.0` | Chaos Mesh CRDs, SLO Hypothesis, Error Budgets, Helm | `16/16` Unit & E2E Tests + CI Gate |
+| [**zero-trust-secrets-mesh**](https://github.com/shrutibawase/zero-trust-secrets-mesh) | `v1.0.0` | SPIFFE SVID, Dynamic Secrets, Envelope KMS, mTLS CA, ESO | `12/12` Unit & E2E Tests + CI Gate |
 | [**azure-enterprise-landing-zones**](https://github.com/shrutibawase/azure-enterprise-landing-zones) | `v1.0.0` | Terraform, Terragrunt, Azure CAF, DCR/KQL, GRS DR | `35+` Automated E2E Checks + Drift Sync |
 | [**zero-trust-k8s-gitops**](https://github.com/shrutibawase/zero-trust-k8s-gitops) | `v1.0.0` | AKS, ArgoCD, Sigstore Cosign, Kyverno, Cilium eBPF | SLSA L3 Supply Chain & Policy Audits |
 | [**azure-vm-app-deployment**](https://github.com/shrutibawase/azure-vm-app-deployment) | `v1.0.0` | Terraform, Ansible, Azure Key Vault, GitHub Actions | Hardened VM & CI Validation Pipeline |
