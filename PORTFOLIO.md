@@ -39,3 +39,19 @@ Zero-Trust AKS GitOps & Software Supply Chain Security Reference Platform:
 ## 5. [`azure-vm-app-deployment`](https://github.com/shrutibawase/azure-vm-app-deployment) (`v1.0.0`)
 Modular Production Azure VM Application Stack in Terraform & Ansible:
 - End-to-end hardened VM provisioning, NSG segmentation, automated configuration management, Key Vault secret injection, and CI/CD validation workflows.
+
+---
+
+## 6. [`chaos-resilience-platform`](https://github.com/shrutibawase/chaos-resilience-platform) (`v1.0.0`)
+Deterministic Kubernetes Fault-Injection Engine, Automated Steady-State SLO Hypothesis Validator & Continuous GameDay Scorer:
+- **Steady-State SLO Hypothesis & Safety Guards**: Evaluates Availability (`>=99.5%`), P95 Latency (`<=250ms`), and 5xx rates across `baseline`/`turbulence`/`recovery` while blocking control-plane namespaces (`kube-system`, `argocd`, `kyverno`) and enforcing a `<=25%` replica blast cap.
+- **Fault Drivers & Chaos Mesh CRDs**: 7 production fault drivers (`pod_kill`, `network_latency`, `packet_loss`, `cpu_stress`, `memory_stress`, `dns_blackhole`, `az_drain`) with rollback cleanup and `chaos-mesh.org/v1alpha1` YAML compilation.
+- **GameDay Operations & Packaging**: Multi-window SRE error budget freeze gates (`14.4x`/`6.0x`), cascading SPOF topology detection, resilience scorecard (`0–100`, Grade `A+`–`F`), Prometheus metrics (`/metrics`, `/gameday`, `/healthz` on `:9108`), Grafana dashboard, non-root Dockerfile, and Helm weekly `CronJob` (`16/16` unit & E2E tests).
+
+---
+
+## 7. [`zero-trust-secrets-mesh`](https://github.com/shrutibawase/zero-trust-secrets-mesh) (`v1.0.0`)
+Cryptographic SPIFFE SVID Workload Attestation, Dynamic Ephemeral JIT Secret Leasing & Mutual TLS Mesh Control Plane:
+- **SPIFFE Identity & Dynamic JIT Secrets**: Issues/verifies HMAC-SHA256 JWT-SVID tokens (`spiffe://prod.zero-trust.local/ns/<ns>/sa/<sa>`) and leases short-lived PostgreSQL & Azure STS credentials with renewal/revocation.
+- **Envelope KMS & Default-Deny RBAC**: 256-bit DEK/KEK separation with Encrypt-then-MAC integrity, `v1 -> v2` key re-wrapping, glob-based SPIFFE path policies, and MFA gates for break-glass access.
+- **mTLS CA, OIDC Federation & ESO Packaging**: Short-lived X.509 workload certificates with CRL revocation, AWS STS / Azure Managed Identity OIDC exchange, Shannon entropy secret leak scanner, SHA-256 hash-chained audit ledger, `external-secrets.io/v1beta1` CRD generator, Prometheus (`/metrics`, `/status`, `/healthz` on `:9110`), non-root Dockerfile, and Helm chart (`12/12` unit & E2E tests).
