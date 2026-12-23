@@ -141,9 +141,32 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/shrutibawase/ebpf-supply-chain-guardian">ebpf-supply-chain-guardian</a> <code>v1.0.0</code></h3>
+      <p><b>eBPF Runtime Security, SLSA L3, Cosign Rekor &amp; Admission Webhook</b></p>
+      <ul>
+        <li><b>eBPF &amp; Drift Defense:</b> <code>SIGKILL</code> syscall enforcement, Tetragon CRDs, container binary drift &amp; SHA-256 ledger.</li>
+        <li><b>Supply Chain Gates:</b> CycloneDX 1.5 KEV/EPSS analyzer, SLSA v1.0 attestations, Rekor Merkle proofs &amp; Kyverno YAML.</li>
+        <li><b>Live Webhook &amp; Packaging:</b> HTTP <code>POST /validate</code>, Prometheus <code>:9112</code>, Grafana, Docker &amp; Helm (<code>11/11</code> tests).</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/eBPF-Tetragon-1F425F?style=flat-square" />
+        <img src="https://img.shields.io/badge/SLSA-Level_3-critical?style=flat-square" />
+        <img src="https://img.shields.io/badge/Sigstore-Rekor-4B5563?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🖥️ <a href="https://github.com/shrutibawase/azure-vm-app-deployment">azure-vm-app-deployment</a> <code>v1.0.0</code></h3>
-      <p><b>Modular Production Azure VM Application Stack (Terraform + Ansible)</b> — Automated hardened VM provisioning, NSG microsegmentation, Key Vault secret injection, and GitHub Actions deployment pipelines. See <a href="https://github.com/shrutibawase/ShrutiBawase/blob/main/PORTFOLIO.md"><b>Full Architectural Index</b></a>.</p>
+      <p><b>Modular Production Azure VM Application Stack (Terraform + Ansible)</b></p>
+      <ul>
+        <li><b>Hardened Provisioning:</b> Modular Terraform VM deployment with NSG microsegmentation and RBAC boundaries.</li>
+        <li><b>Config &amp; Secrets:</b> Automated Ansible configuration management and Azure Key Vault secret injection.</li>
+        <li><b>CI/CD Validation:</b> Automated GitHub Actions deployment checks — see <a href="https://github.com/shrutibawase/ShrutiBawase/blob/main/PORTFOLIO.md"><b>Portfolio Index</b></a>.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Terraform-VM_Stack-844FBA?style=flat-square&logo=terraform&logoColor=white" />
+        <img src="https://img.shields.io/badge/Ansible-Hardened-EE0000?style=flat-square&logo=ansible&logoColor=white" />
+      </p>
     </td>
   </tr>
 </table>
@@ -156,6 +179,7 @@
 | [**cloud-finops-sentinel**](https://github.com/shrutibawase/cloud-finops-sentinel) | `v1.0.0` | Azure & AWS FinOps, P95/Z-Score Analytics, Infracost, Helm | `24/24` Unit & E2E Tests + CI Gate |
 | [**chaos-resilience-platform**](https://github.com/shrutibawase/chaos-resilience-platform) | `v1.0.0` | Chaos Mesh CRDs, SLO Hypothesis, Error Budgets, Helm | `16/16` Unit & E2E Tests + CI Gate |
 | [**zero-trust-secrets-mesh**](https://github.com/shrutibawase/zero-trust-secrets-mesh) | `v1.0.0` | SPIFFE SVID, Dynamic Secrets, Envelope KMS, mTLS CA, ESO | `12/12` Unit & E2E Tests + CI Gate |
+| [**ebpf-supply-chain-guardian**](https://github.com/shrutibawase/ebpf-supply-chain-guardian) | `v1.0.0` | eBPF Tetragon, SLSA v1, Cosign Rekor, CycloneDX, Helm | `11/11` Unit & Live HTTP E2E Tests |
 | [**azure-enterprise-landing-zones**](https://github.com/shrutibawase/azure-enterprise-landing-zones) | `v1.0.0` | Terraform, Terragrunt, Azure CAF, DCR/KQL, GRS DR | `35+` Automated E2E Checks + Drift Sync |
 | [**zero-trust-k8s-gitops**](https://github.com/shrutibawase/zero-trust-k8s-gitops) | `v1.0.0` | AKS, ArgoCD, Sigstore Cosign, Kyverno, Cilium eBPF | SLSA L3 Supply Chain & Policy Audits |
 | [**azure-vm-app-deployment**](https://github.com/shrutibawase/azure-vm-app-deployment) | `v1.0.0` | Terraform, Ansible, Azure Key Vault, GitHub Actions | Hardened VM & CI Validation Pipeline |
