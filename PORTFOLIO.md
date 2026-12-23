@@ -55,3 +55,11 @@ Cryptographic SPIFFE SVID Workload Attestation, Dynamic Ephemeral JIT Secret Lea
 - **SPIFFE Identity & Dynamic JIT Secrets**: Issues/verifies HMAC-SHA256 JWT-SVID tokens (`spiffe://prod.zero-trust.local/ns/<ns>/sa/<sa>`) and leases short-lived PostgreSQL & Azure STS credentials with renewal/revocation.
 - **Envelope KMS & Default-Deny RBAC**: 256-bit DEK/KEK separation with Encrypt-then-MAC integrity, `v1 -> v2` key re-wrapping, glob-based SPIFFE path policies, and MFA gates for break-glass access.
 - **mTLS CA, OIDC Federation & ESO Packaging**: Short-lived X.509 workload certificates with CRL revocation, AWS STS / Azure Managed Identity OIDC exchange, Shannon entropy secret leak scanner, SHA-256 hash-chained audit ledger, `external-secrets.io/v1beta1` CRD generator, Prometheus (`/metrics`, `/status`, `/healthz` on `:9110`), non-root Dockerfile, and Helm chart (`12/12` unit & E2E tests).
+
+---
+
+## 8. [`ebpf-supply-chain-guardian`](https://github.com/shrutibawase/ebpf-supply-chain-guardian) (`v1.0.0`)
+eBPF Kernel Runtime Security, CycloneDX 1.5 SBOM CVSS/EPSS/KEV Gating, SLSA v1.0 Level 3 Provenance & Kubernetes Admission Control Plane:
+- **eBPF Syscall Enforcer & Tetragon Compiler**: Evaluates `openat`, `execve`, `ptrace`, `mount`, and `connect` syscalls (`ALLOW`/`ALERT`/`SIGKILL`) to stop credential reads, `CAP_SYS_ADMIN` escapes, `/tmp` binary drops, and reverse shells while compiling `cilium.io/v1alpha1` `TracingPolicy` YAML.
+- **CycloneDX SBOM, SLSA L3 & Sigstore Rekor**: Enforces CISA KEV + CVSS/EPSS + copyleft license gates, validates in-toto `https://slsa.dev/provenance/v1` envelopes + RFC 6962 Rekor Merkle inclusion proofs, and generates `kyverno.io/v1` `ClusterPolicy` manifests.
+- **Drift Detection, Live Webhook & Packaging**: Detects writable `/tmp` drops and ELF binary tampering into a SHA-256 hash-chained `SecurityIncidentLedger`, serves live `POST /validate` (`AdmissionReview v1`) + Prometheus `/metrics` on `:9112`, Grafana dashboard, non-root Dockerfile, and Helm Chart with `ValidatingWebhookConfiguration` (`11/11` unit & E2E tests).
