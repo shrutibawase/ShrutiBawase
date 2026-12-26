@@ -63,3 +63,11 @@ eBPF Kernel Runtime Security, CycloneDX 1.5 SBOM CVSS/EPSS/KEV Gating, SLSA v1.0
 - **eBPF Syscall Enforcer & Tetragon Compiler**: Evaluates `openat`, `execve`, `ptrace`, `mount`, and `connect` syscalls (`ALLOW`/`ALERT`/`SIGKILL`) to stop credential reads, `CAP_SYS_ADMIN` escapes, `/tmp` binary drops, and reverse shells while compiling `cilium.io/v1alpha1` `TracingPolicy` YAML.
 - **CycloneDX SBOM, SLSA L3 & Sigstore Rekor**: Enforces CISA KEV + CVSS/EPSS + copyleft license gates, validates in-toto `https://slsa.dev/provenance/v1` envelopes + RFC 6962 Rekor Merkle inclusion proofs, and generates `kyverno.io/v1` `ClusterPolicy` manifests.
 - **Drift Detection, Live Webhook & Packaging**: Detects writable `/tmp` drops and ELF binary tampering into a SHA-256 hash-chained `SecurityIncidentLedger`, serves live `POST /validate` (`AdmissionReview v1`) + Prometheus `/metrics` on `:9112`, Grafana dashboard, non-root Dockerfile, and Helm Chart with `ValidatingWebhookConfiguration` (`11/11` unit & E2E tests).
+
+---
+
+## 9. [`otel-trace-rca-engine`](https://github.com/shrutibawase/otel-trace-rca-engine) (`v1.0.0`)
+OpenTelemetry Distributed Trace DAG Processor, Tail-Based Error/Latency Sampler, Leaf-First Root-Cause Attribution & Live OTLP HTTP Receiver:
+- **Trace DAG & Tail Sampling**: Computes interval-merged exclusive self-time across overlapping async child spans, extracts longest Critical Paths, and buffers traces for deterministic `ERROR` / `>=500ms` / `HTTP 5xx` tail sampling.
+- **Root-Cause Attribution & Correlation**: Isolates `ORIGIN_FAULT` leaves over `DOWNSTREAM_CASCADE` callers, parses OTLP/HTTP `resourceSpans` JSON, checks W3C `traceparent`/`tracestate` continuity, links structured `ERROR` logs, and flags statistical latency regressions (`Z >= 3.0`).
+- **Live OTLP Receiver, Collector & Helm Packaging**: Serves `POST /v1/traces`, `/healthz`, `/status`, and Prometheus `/metrics` on `:9114`, ships `otel-collector-config.yaml`, Grafana RCA dashboard, non-root Dockerfile, and Kubernetes Helm Chart (`10/10` unit & live OTLP E2E tests).
