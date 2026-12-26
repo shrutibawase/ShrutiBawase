@@ -156,17 +156,24 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🖥️ <a href="https://github.com/shrutibawase/azure-vm-app-deployment">azure-vm-app-deployment</a> <code>v1.0.0</code></h3>
-      <p><b>Modular Production Azure VM Application Stack (Terraform + Ansible)</b></p>
+      <h3>🔭 <a href="https://github.com/shrutibawase/otel-trace-rca-engine">otel-trace-rca-engine</a> <code>v1.0.0</code></h3>
+      <p><b>OpenTelemetry Distributed Trace DAG, Tail Sampling &amp; Automated RCA Engine</b></p>
       <ul>
-        <li><b>Hardened Provisioning:</b> Modular Terraform VM deployment with NSG microsegmentation and RBAC boundaries.</li>
-        <li><b>Config &amp; Secrets:</b> Automated Ansible configuration management and Azure Key Vault secret injection.</li>
-        <li><b>CI/CD Validation:</b> Automated GitHub Actions deployment checks — see <a href="https://github.com/shrutibawase/ShrutiBawase/blob/main/PORTFOLIO.md"><b>Portfolio Index</b></a>.</li>
+        <li><b>DAG &amp; Leaf-First RCA:</b> Interval-merged self-time, Critical Path &amp; <code>ORIGIN_FAULT</code> attribution vs cascades.</li>
+        <li><b>OTLP &amp; Z-Score Alerts:</b> <code>resourceSpans</code> parser, W3C hop checks, structured log linking &amp; <code>Z &gt;= 3.0</code> latency spikes.</li>
+        <li><b>OTLP Receiver &amp; Helm:</b> Live <code>POST /v1/traces</code>, Prometheus <code>:9114</code>, Collector YAML, Grafana &amp; Helm (<code>10/10</code> tests).</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Terraform-VM_Stack-844FBA?style=flat-square&logo=terraform&logoColor=white" />
-        <img src="https://img.shields.io/badge/Ansible-Hardened-EE0000?style=flat-square&logo=ansible&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenTelemetry-OTLP-7B61FF?style=flat-square&logo=opentelemetry&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tail_Sampling-Enabled-10b981?style=flat-square" />
+        <img src="https://img.shields.io/badge/RCA-Automated-ef4444?style=flat-square" />
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🖥️ <a href="https://github.com/shrutibawase/azure-vm-app-deployment">azure-vm-app-deployment</a> <code>v1.0.0</code></h3>
+      <p><b>Modular Production Azure VM Application Stack (Terraform + Ansible)</b> — Automated hardened VM provisioning, NSG microsegmentation, Key Vault secret injection, and GitHub Actions validation pipelines. See <a href="https://github.com/shrutibawase/ShrutiBawase/blob/main/PORTFOLIO.md"><b>Full Architectural Index</b></a>.</p>
     </td>
   </tr>
 </table>
@@ -180,6 +187,7 @@
 | [**chaos-resilience-platform**](https://github.com/shrutibawase/chaos-resilience-platform) | `v1.0.0` | Chaos Mesh CRDs, SLO Hypothesis, Error Budgets, Helm | `16/16` Unit & E2E Tests + CI Gate |
 | [**zero-trust-secrets-mesh**](https://github.com/shrutibawase/zero-trust-secrets-mesh) | `v1.0.0` | SPIFFE SVID, Dynamic Secrets, Envelope KMS, mTLS CA, ESO | `12/12` Unit & E2E Tests + CI Gate |
 | [**ebpf-supply-chain-guardian**](https://github.com/shrutibawase/ebpf-supply-chain-guardian) | `v1.0.0` | eBPF Tetragon, SLSA v1, Cosign Rekor, CycloneDX, Helm | `11/11` Unit & Live HTTP E2E Tests |
+| [**otel-trace-rca-engine**](https://github.com/shrutibawase/otel-trace-rca-engine) | `v1.0.0` | OTLP HTTP, Tail Sampling, Trace DAG, Z-Score RCA, Helm | `10/10` Unit & Live OTLP E2E Tests |
 | [**azure-enterprise-landing-zones**](https://github.com/shrutibawase/azure-enterprise-landing-zones) | `v1.0.0` | Terraform, Terragrunt, Azure CAF, DCR/KQL, GRS DR | `35+` Automated E2E Checks + Drift Sync |
 | [**zero-trust-k8s-gitops**](https://github.com/shrutibawase/zero-trust-k8s-gitops) | `v1.0.0` | AKS, ArgoCD, Sigstore Cosign, Kyverno, Cilium eBPF | SLSA L3 Supply Chain & Policy Audits |
 | [**azure-vm-app-deployment**](https://github.com/shrutibawase/azure-vm-app-deployment) | `v1.0.0` | Terraform, Ansible, Azure Key Vault, GitHub Actions | Hardened VM & CI Validation Pipeline |
