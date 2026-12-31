@@ -71,3 +71,11 @@ OpenTelemetry Distributed Trace DAG Processor, Tail-Based Error/Latency Sampler,
 - **Trace DAG & Tail Sampling**: Computes interval-merged exclusive self-time across overlapping async child spans, extracts longest Critical Paths, and buffers traces for deterministic `ERROR` / `>=500ms` / `HTTP 5xx` tail sampling.
 - **Root-Cause Attribution & Correlation**: Isolates `ORIGIN_FAULT` leaves over `DOWNSTREAM_CASCADE` callers, parses OTLP/HTTP `resourceSpans` JSON, checks W3C `traceparent`/`tracestate` continuity, links structured `ERROR` logs, and flags statistical latency regressions (`Z >= 3.0`).
 - **Live OTLP Receiver, Collector & Helm Packaging**: Serves `POST /v1/traces`, `/healthz`, `/status`, and Prometheus `/metrics` on `:9114`, ships `otel-collector-config.yaml`, Grafana RCA dashboard, non-root Dockerfile, and Kubernetes Helm Chart (`10/10` unit & live OTLP E2E tests).
+
+---
+
+## 10. [`progressive-canary-mesh`](https://github.com/shrutibawase/progressive-canary-mesh) (`v1.0.0`)
+Automated Progressive Delivery, Kayenta-Style Statistical Canary Judge, Multi-Region Failover & Istio/Argo Rollouts Traffic Controller:
+- **Statistical Canary Judge & Rollout Machine**: Combines Welch's unequal-variance t-test, non-parametric Cliff's delta effect size, and hard SLA ceilings to output `PROMOTE`/`HOLD`/`ROLLBACK`, driving `5% -> 25% -> 50% -> 100%` ramps with instant rollback and SHA-256 transition receipts.
+- **Mesh Compilation, Shadow Mirroring & Freeze Gates**: Compiles Istio `VirtualService`, Argo `Rollout`, and `mirrorPercentage` dark-launch YAML manifests while enforcing SRE burn-rate freezes (`14.4x` 1h / `6.0x` 6h), synthetic smoke probes, proportional regional draining, and `X-Canary-Signature-256` HMAC notifications.
+- **Live Evaluation Server & Packaging**: Serves `POST /evaluate`, `/healthz`, `/status`, and Prometheus `/metrics` on `:9116`, ships a Grafana dashboard, non-root Dockerfile, and Kubernetes Helm Chart (`9/9` unit & live HTTP E2E tests).
